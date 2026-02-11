@@ -9,13 +9,13 @@
 </template>
 
 <script setup lang="ts">
-import { useFetch } from "#app";
+import { useFetch , useNuxtApp } from "#app";
 import { GoogleSignInButton, type CredentialResponse } from "vue3-google-signin";
 
 const ggLoginSuccess = async (response: CredentialResponse) => {
   const { credential } = response;
   try {
-    await useFetch("http://localhost:3000/google-authentication", {
+    await $fetch("http://localhost:3000/google-authentication", {
       method: "POST",
       body: { token: credential },
     });

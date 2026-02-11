@@ -4,6 +4,9 @@
      <social-google-login/>
      <social-facebook-login/>
     </div>
+    <div class="flex m-8 gap-4">
+      <social-youtube-link/>
+    </div>
   </div>
 </template>
 
